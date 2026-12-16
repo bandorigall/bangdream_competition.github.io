@@ -1,6 +1,6 @@
 {
   "klolman_list": [
-    "chore4461",
-    "nyam007"
+    "nyam007",
+    "angel5688"
   ]
 }
